@@ -23,8 +23,8 @@
 	});
 </script>
 
-<a href="/news/articles/{slug}"
-	><article class:force-pc-v-on-semi-narrow={forceDesktopVerOnSemiNarrow}>
+<a href="/news/articles/{slug}">
+	<article class:force-pc-v-on-semi-narrow={forceDesktopVerOnSemiNarrow}>
 		<div class="thumbnail-img">
 			<img
 				src={thumbnailImgFmt === null
@@ -38,8 +38,8 @@
 			<h2>{meta.title}</h2>
 			<time datetime={datePlus9h.toISOString()}>{$dateI18n(date, { format: 'long' })}</time>
 		</div>
-	</article></a
->
+	</article>
+</a>
 
 <style lang="scss">
 	@use 'stylesheets/news/article_card';

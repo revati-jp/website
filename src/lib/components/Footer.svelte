@@ -12,21 +12,23 @@
 <footer inert={$isDrawerMenuOpened}>
 	<p class="copyright">{COPYRIGHT}</p>
 	<div>
-		<a href="/privacy">Privacy</a><a href="mailto:{SOCIALS.email}">Contact</a><a href="/licenses"
-			>Licenses</a
-		><a href="/feed" target="_blank" class="no-after-icn">Feed</a><a
-			href="https://github.com/revati-jp/website">Source</a
+		<a href="/privacy">Privacy</a><a href="mailto:{SOCIALS.email}">Contact</a><a href="/licenses">
+			Licenses
+		</a><a href="/feed" target="_blank" class="no-after-icn">Feed</a><a
+			href="https://github.com/revati-jp/website"
 		>
+			Source
+		</a>
 	</div>
 	<div class="socials"><Socials style="margin-top: 21px;" /></div>
 	<div>
-		<a href="https://studio.revati.jp" target="_blank" rel="noopener" class="no-after-icn"
-			><img
+		<a href="https://studio.revati.jp" target="_blank" rel="noopener" class="no-after-icn">
+			<img
 				src="/images/logos/REVATI-Studio/250724_studio_logo_banner.webp"
 				alt={REVATI_STUDIO_TITLE}
 				title={REVATI_STUDIO_TITLE}
-			/></a
-		>
+			/>
+		</a>
 	</div>
 	<div class="lang-btn"><LangSwitcher /></div>
 </footer>

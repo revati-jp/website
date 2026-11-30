@@ -65,14 +65,16 @@
 				aria-label={$_('w.prev')}
 				class="arrow back-arrow"
 				class:inactive={isFirstPage}
-				><ChevronArrow direction="left" transparent={isFirstPage} /></button
-			><button
+			>
+				<ChevronArrow direction="left" transparent={isFirstPage} />
+			</button><button
 				onclick={() => pageFlip(1)}
 				aria-label={$_('w.next')}
 				class="arrow forward-arrow"
 				class:inactive={isLastPage}
-				><ChevronArrow direction="right" transparent={isLastPage} /></button
 			>
+				<ChevronArrow direction="right" transparent={isLastPage} />
+			</button>
 		</div>
 	{/if}
 

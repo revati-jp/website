@@ -107,8 +107,8 @@
 				<th colSpan="2">
 					{$_('w.crosshairSettings')}
 					{1 < crosshairs.length ? i + 1 : ''}
-				</th></tr
-			>
+				</th>
+			</tr>
 		</thead>
 		<tbody>
 			{#if crosshair.type !== null}
@@ -129,8 +129,9 @@
 					<span
 						class="color"
 						style="text-decoration-color: {convertColNameToHexCol(crosshairColName)};"
-						>{$_(`${T9N_KEY_PREFIX}color.${crosshairColName}`)}</span
 					>
+						{$_(`${T9N_KEY_PREFIX}color.${crosshairColName}`)}
+					</span>
 				</td>
 			</tr>
 			{#if crosshair.thickness !== null}
@@ -169,7 +170,8 @@
 					<span
 						class="color"
 						style="text-decoration-color: {convertColNameToHexCol(outlineColName)};"
-						>{$_(`${T9N_KEY_PREFIX}color.${outlineColName}`)}
+					>
+						{$_(`${T9N_KEY_PREFIX}color.${outlineColName}`)}
 					</span>
 				</td>
 			</tr>

@@ -72,14 +72,14 @@
 		<h2>{$_('o2blast.links.title')}</h2>
 		<ul>
 			<li>
-				<a href="https://x.com/O2_Blast" target="_blank" rel="noopener noreferrer"
-					>{$_('o2blast.links.officialX')}</a
-				>
+				<a href="https://x.com/O2_Blast" target="_blank" rel="noopener noreferrer">
+					{$_('o2blast.links.officialX')}
+				</a>
 			</li>
 			<li>
-				<a href="https://www.youtube.com/@O2BLAST" target="_blank" rel="noopener noreferrer"
-					>{$_('o2blast.links.officialYouTube')}</a
-				>
+				<a href="https://www.youtube.com/@O2BLAST" target="_blank" rel="noopener noreferrer">
+					{$_('o2blast.links.officialYouTube')}
+				</a>
 			</li>
 		</ul>
 	</div>
