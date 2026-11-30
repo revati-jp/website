@@ -116,31 +116,33 @@ export const MEMBER_LISTS: Division[] = [
 		sectionId: 'overwatch',
 		divisionName: 'Overwatch',
 		members: [
-			// ▼ マネージャー
-			{
-				memberName: 'KISHI',
-				icon: 'kishi.webp',
-				role: 'Manager',
-				country: 'jp',
-				birthday: { year: 2005, month: 9, day: 2 },
-				age: null,
-				twitter: 'kishi_krunk',
-				youtube: null,
-				twitch: null,
-				homepage: null
-			},
-			{
-				memberName: 'LUD',
-				icon: null,
-				role: 'Manager',
-				country: 'jp',
-				birthday: null,
-				age: null,
-				twitter: 'Luvica_Lore',
-				youtube: null,
-				twitch: null,
-				homepage: null
-			}
+			// 再編中のため一時的に非表示
+			//
+			// // ▼ マネージャー
+			// {
+			// 	memberName: 'KISHI',
+			// 	icon: 'kishi.webp',
+			// 	role: 'Manager',
+			// 	country: 'jp',
+			// 	birthday: { year: 2005, month: 9, day: 2 },
+			// 	age: null,
+			// 	twitter: 'kishi_krunk',
+			// 	youtube: null,
+			// 	twitch: null,
+			// 	homepage: null
+			// },
+			// {
+			// 	memberName: 'LUD',
+			// 	icon: null,
+			// 	role: 'Manager',
+			// 	country: 'jp',
+			// 	birthday: null,
+			// 	age: null,
+			// 	twitter: 'Luvica_Lore',
+			// 	youtube: null,
+			// 	twitch: null,
+			// 	homepage: null
+			// }
 		]
 	},
 	{
