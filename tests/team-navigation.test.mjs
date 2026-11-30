@@ -52,7 +52,7 @@ test('historical URLs, including the curly apostrophe and split R6 roster, resol
 	}
 });
 
-test('unknown, empty, removed and inherited-property names safely select the first division', () => {
+test('unknown, empty, removed and inherited-property names safely select the first non-empty division', () => {
 	for (const value of [
 		null,
 		'',
@@ -65,8 +65,27 @@ test('unknown, empty, removed and inherited-property names safely select the fir
 		'constructor',
 		'toString'
 	]) {
-		assert.equal(resolve(value), sections[0].divisions[0]);
+		assert.equal(
+			resolve(value),
+			sections.flatMap((s) => s.divisions).find((d) => 0 < d.members.length)
+		);
 	}
+});
+
+test('fallback skips empty divisions, keeps explicit empty ones, and uses the first if all are empty', () => {
+	const member = { memberName: 'M' };
+	const legacy = {};
+	const mixed = getTeamSections(
+		[fixtureSection('a')],
+		[fixtureDivision('empty', 'a'), { ...fixtureDivision('filled', 'a'), members: [member] }]
+	);
+	assert.equal(resolveDivision(null, mixed, legacy).id, 'filled');
+	assert.equal(resolveDivision('empty', mixed, legacy).id, 'empty');
+	const allEmpty = getTeamSections(
+		[fixtureSection('a')],
+		[fixtureDivision('x', 'a'), fixtureDivision('y', 'a')]
+	);
+	assert.equal(resolveDivision(null, allEmpty, legacy).id, 'x');
 });
 
 const fixtureSection = (id) => ({ id, label: `Section ${id}` });
