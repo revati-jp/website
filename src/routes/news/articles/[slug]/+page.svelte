@@ -90,8 +90,8 @@
 			<hr />
 			<Article body={data.component} />
 		{/if}
-		<a href="/news"
-			>{$_(
+		<a href="/news">
+			{$_(
 				'news.back'
 			)}<!--
 				Bootstrap Icons - Box arrow in down left

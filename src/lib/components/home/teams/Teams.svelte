@@ -82,8 +82,10 @@
 							href={divisionHref(page.url, selected ? currentDivision.id : section.divisions[0].id)}
 							class="section-link"
 							onfocus={(event) => revealLink(event.currentTarget)}
-							aria-current={selected ? 'true' : undefined}>{section.label}</a
+							aria-current={selected ? 'true' : undefined}
 						>
+							{section.label}
+						</a>
 					</li>
 				{/each}
 			</ul>
@@ -101,8 +103,9 @@
 								class="division-link"
 								onfocus={(event) => revealLink(event.currentTarget)}
 								aria-current={division.id === currentDivision.id ? 'true' : undefined}
-								>{division.navLabel ?? division.divisionName}</a
 							>
+								{division.navLabel ?? division.divisionName}
+							</a>
 						</li>
 					{/each}
 				</ul>

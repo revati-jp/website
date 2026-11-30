@@ -56,9 +56,9 @@
 			{#each HEADER_ITEMS as item (item)}
 				{#if item === 'contact'}
 					<li class="item-contact">
-						<button class:active={false} onclick={() => isContactModalOpen.set(true)}
-							>CONTACT</button
-						>
+						<button class:active={false} onclick={() => isContactModalOpen.set(true)}>
+							CONTACT
+						</button>
 					</li>
 				{:else}
 					<li>
@@ -67,8 +67,10 @@
 							class:active={currentSection === ''
 								? url.hash === '#' + item || url.pathname.split('/')[1] === item
 								: currentSection === item}
-							onclick={() => isDrawerMenuOpened.set(false)}>{item.toUpperCase()}</a
+							onclick={() => isDrawerMenuOpened.set(false)}
 						>
+							{item.toUpperCase()}
+						</a>
 					</li>
 				{/if}
 			{/each}

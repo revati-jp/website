@@ -89,7 +89,7 @@
 // - Section 削除時は所属 Division も削除するか、別の sectionId に移してください。
 // - URL は `?div=<Division id>#teams`。旧方式での URL の値は LEGACY_DIVISION_IDS で固定して保持します。
 //   Rainbow Six Siege の旧 URL は Astra へ移行します。削除した部門の別名は削除または移行先へ変更します。
-// - 未指定・不明・削除済みの URL は、先頭の表示可能な Section の先頭 Division を表示します。
+// - 未指定・不明・削除済みの URL は、メンバーが1人以上いる先頭の Division を表示します（全部門が空なら先頭の Division）。
 // - メンバーの重複所属を、ナビゲーション整理のために統合・削除しないでください。
 // - URL 互換性・所属整合性の検査: `node --test tests/team-navigation.test.mjs`
 
@@ -116,31 +116,33 @@ export const MEMBER_LISTS: Division[] = [
 		sectionId: 'overwatch',
 		divisionName: 'Overwatch',
 		members: [
-			// ▼ マネージャー
-			{
-				memberName: 'KISHI',
-				icon: 'kishi.webp',
-				role: 'Manager',
-				country: 'jp',
-				birthday: { year: 2005, month: 9, day: 2 },
-				age: null,
-				twitter: 'kishi_krunk',
-				youtube: null,
-				twitch: null,
-				homepage: null
-			},
-			{
-				memberName: 'LUD',
-				icon: null,
-				role: 'Manager',
-				country: 'jp',
-				birthday: null,
-				age: null,
-				twitter: 'Luvica_Lore',
-				youtube: null,
-				twitch: null,
-				homepage: null
-			}
+			// 再編中のため一時的に非表示
+			//
+			// // ▼ マネージャー
+			// {
+			// 	memberName: 'KISHI',
+			// 	icon: 'kishi.webp',
+			// 	role: 'Manager',
+			// 	country: 'jp',
+			// 	birthday: { year: 2005, month: 9, day: 2 },
+			// 	age: null,
+			// 	twitter: 'kishi_krunk',
+			// 	youtube: null,
+			// 	twitch: null,
+			// 	homepage: null
+			// },
+			// {
+			// 	memberName: 'LUD',
+			// 	icon: null,
+			// 	role: 'Manager',
+			// 	country: 'jp',
+			// 	birthday: null,
+			// 	age: null,
+			// 	twitter: 'Luvica_Lore',
+			// 	youtube: null,
+			// 	twitch: null,
+			// 	homepage: null
+			// }
 		]
 	},
 	{

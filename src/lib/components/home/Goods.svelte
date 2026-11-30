@@ -10,8 +10,10 @@
 	href="https://suzuri.jp/revati_jp"
 	target="_blank"
 	rel="noopener noreferrer"
-	title={$_('goods.storeLinkTitle')}>{$_('goods.storeLink')}</a
+	title={$_('goods.storeLinkTitle')}
 >
+	{$_('goods.storeLink')}
+</a>
 
 <style lang="scss">
 	@use 'stylesheets/variables/mixin' as *;

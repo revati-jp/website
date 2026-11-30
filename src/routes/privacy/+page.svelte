@@ -30,16 +30,16 @@
 		<div class="content"><Policy /></div>
 		<hr />
 		<p>
-			<time datetime={establishedData.toISOString()}
-				>{$_('w.establishedOn', {
+			<time datetime={establishedData.toISOString()}>
+				{$_('w.establishedOn', {
 					values: { date: $dateI18n(establishedData, { format: 'long' }) }
-				})}</time
-			>
+				})}
+			</time>
 			{#each revisedDates as date (date)}
 				<br />
-				<time datetime={date.toISOString()}
-					>{$_('w.revisedOn', { values: { date: $dateI18n(date, { format: 'long' }) } })}</time
-				>
+				<time datetime={date.toISOString()}>
+					{$_('w.revisedOn', { values: { date: $dateI18n(date, { format: 'long' }) } })}
+				</time>
 			{/each}
 		</p>
 	</section>

@@ -42,28 +42,30 @@
 							title="@{twitter}"
 							loading="lazy"
 							class="vertical-icn"
-						/></a
-					>{/if}{#if youtube}{@const path = youtube[0] === '@' ? youtube : `channel/${youtube}`}
+						/>
+					</a>{/if}{#if youtube}{@const path = youtube[0] === '@' ? youtube : `channel/${youtube}`}
 					<a
 						href="https://youtube.com/{path}"
 						target="_blank"
 						rel="noopener noreferrer"
 						class="no-after-icn"
-						><img
+					>
+						<img
 							src="/images/logos/yt_icon_rgb.webp"
 							alt="YouTube"
 							width="128"
 							height="90"
 							title="/{path}"
 							loading="lazy"
-						/></a
-					>{/if}{#if twitch}
+						/>
+					</a>{/if}{#if twitch}
 					<a
 						href="https://twitch.tv/{twitch}"
 						target="_blank"
 						rel="noopener noreferrer"
 						class="no-after-icn twitch-icn-a"
-						><img
+					>
+						<img
 							src="/images/logos/twitch.svg"
 							alt="Twitch"
 							width="118"
@@ -71,8 +73,8 @@
 							class="vertical-icn"
 							title="@{twitch}"
 							loading="lazy"
-						/></a
-					>{/if}{#if other}
+						/>
+					</a>{/if}{#if other}
 					<a href={other} target="_blank" rel="noopener noreferrer" class="no-after-icn">
 						<MaterialIcon
 							kind="link-45deg"
