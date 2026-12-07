@@ -408,7 +408,7 @@ export const MEMBER_LISTS: Division[] = [
 		members: [
 			{
 				memberName: '音又のる',
-				icon: null,
+				icon: 'noru.webp',
 				role: 'Streamer',
 				country: null,
 				birthday: null,
