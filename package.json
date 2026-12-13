@@ -1,6 +1,6 @@
 {
 	"name": "revati_website",
-	"version": "5.3.3",
+	"version": "5.3.4",
 	"private": true,
 	"imports": {
 		"#lib/*": "./src/lib/*"
