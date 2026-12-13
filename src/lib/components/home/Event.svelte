@@ -11,13 +11,7 @@
 		rel="noopener"
 	>
 		{$_('event.desc.2')}
-	</a>{$_('event.desc.3')}<br />{$_('event.desc.4')}<a
-		href="https://camp-fire.jp/projects/946239/view"
-		target="_blank"
-		rel="noopener noreferrer"
-	>
-		{$_('event.desc.5')}
-	</a>{$_('event.desc.6')}
+	</a>{$_('event.desc.3')}
 </p>
 
 <!-- <a
