@@ -6,7 +6,7 @@
 
 <p>
 	{$_('event.desc.0')}<br />{$_('event.desc.1')}<a
-		href="https://tournament.revati.jp"
+		href="https://tournament.revati.jp/community/gateway"
 		target="_blank"
 		rel="noopener"
 	>
