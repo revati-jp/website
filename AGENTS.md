@@ -11,6 +11,8 @@ Localization is managed via `ja.json`, `en.json`, and `ko.json` files located in
 - Frontend: Svelte 5, SvelteKit 3, SCSS
 - Language: TypeScript 6 (strict mode)
 - Hosting: Cloudflare Pages
+  - Preview deployments (`https://{branch}.revati.pages.dev`) are protected by Cloudflare Access.
+    Requests without its session cookie (e.g., from `curl`) are redirected to the login page.
 - Repository: https://github.com/revati-jp/website-dev
 
 ## Commands
@@ -39,6 +41,8 @@ Localization is managed via `ja.json`, `en.json`, and `ko.json` files located in
 
 - When using the `z-index` property, ensure you update the Z-Index list in `docs/SPECIFICATION.md`.
 - When adding new CSS variables (not Sass variables), ensure you update the CSS Variable list in `docs/SPECIFICATION.md`.
+- When a `load` function fetches a prerendered endpoint or a file in `static/`, ensure `handleFetch` in `src/hooks.server.ts` responds to it (as it does for `/api/articles/thumbnail-imgs`).
+  During SSR, SvelteKit requests such paths over HTTP without cookies, so Cloudflare Access redirects the request on preview deployments and the page fails with 500 Internal Error.
 - Commit messages should follow the **Conventional Commits** specification.
   (`<type>[(optional-scope)]: <description>` with optional body and footer)
 
