@@ -2,7 +2,7 @@
 	import { _ } from 'svelte-i18n';
 </script>
 
-<img src="/images/Gateway-tournament-kv.webp" alt="REVATI Community CUP 'GATEWAY'" />
+<img src="/images/Gateway2-tournament-kv.webp" alt="REVATI Community CUP 'GATEWAY' #2" />
 
 <p>
 	{$_('event.desc.0')}<br />{$_('event.desc.1')}<a
