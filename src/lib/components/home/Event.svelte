@@ -5,13 +5,16 @@
 <img src="/images/Gateway2-tournament-kv.webp" alt="REVATI Community CUP 'GATEWAY' #2" />
 
 <p>
-	{$_('event.desc.0')}<br />{$_('event.desc.1')}<a
-		href="https://tournament.revati.jp/community/gateway"
-		target="_blank"
-		rel="noopener"
-	>
-		{$_('event.desc.2')}
-	</a>{$_('event.desc.3')}
+	{$_('event.desc.0')}<br />
+	<span>
+		{$_('event.desc.1')}<a
+			href="https://x.com/REVATI_COMM"
+			target="_blank"
+			rel="noopener noreferrer"
+		>
+			{$_('event.desc.2')}
+		</a>{$_('event.desc.3')}
+	</span>{$_('event.descGap', { default: '' })}<span>{$_('event.desc.4')}</span>
 </p>
 
 <!-- <a
@@ -35,6 +38,13 @@
 		margin: 14px auto !important;
 		font-size: 17px !important;
 		letter-spacing: -0.5px !important;
+	}
+
+	// Each phrase is its own box, so the line breaks between phrases first
+	// and only wraps inside a phrase on narrow screens.
+	span {
+		display: inline-block;
+		text-wrap: balance;
 	}
 
 	// span {

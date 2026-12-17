@@ -99,10 +99,12 @@
 	"event": {
 		"desc": [
 			"The next tournament is scheduled to take place in January.",
-			"You can view details from the previous tournament ",
-			"here",
-			"."
+			"Follow the tournament's ",
+			"official X",
+			" account",
+			"to get the latest updates right away."
 		],
+		"descGap": " ",
 		"websiteLink": "Special website here"
 	},
 	"creative": {
