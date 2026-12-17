@@ -99,16 +99,18 @@
 	"event": {
 		"desc": [
 			"The next tournament is scheduled to take place in January.",
-			"You can view details from the previous tournament ",
-			"here",
-			"."
+			"Follow the tournament's ",
+			"official X",
+			" account",
+			"to get the latest updates right away."
 		],
+		"descGap": " ",
 		"websiteLink": "Special website here"
 	},
 	"creative": {
 		"desc": [
-			"Introducing ",
-			", our new creative studio 🚀",
+			"Meet ",
+			", our creative studio 💫",
 			"We are your one-stop solution for bringing any creative vision to life, covering everything from video and music production to design, translation, and web development, and more. We look forward to your inquiries."
 		],
 		"websiteLink": "Official website here"
